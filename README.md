@@ -1,0 +1,3 @@
+Developed a Retrieval-Augmented Generation (RAG) pipeline to enable natural language querying of structured CSV datasets, utilizing the Mistral-7B LLM and LangChain framework for efficient context retrieval.
+Engineered a custom data ingestion workflow that pre-processes raw CSV data into document chunks and generates embeddings using HuggingFace models for storage in a local vector database.
+Optimized retrieval accuracy by implementing recursive character text splitting and refined prompt engineering, ensuring the chatbot provides precise, context-aware answers based solely on the uploaded data.
